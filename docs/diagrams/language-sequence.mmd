@@ -1,0 +1,13 @@
+sequenceDiagram
+  actor Visitor
+  participant Button as Language button
+  participant App as app.js
+  participant Copy as content.js
+  participant Page as Document
+  Visitor->>Button: Click KK, RU or EN
+  Button->>App: setLanguage(language)
+  App->>Copy: Read supported language dictionary
+  Copy-->>App: Translated text and metadata
+  App->>Page: Update text, labels, title, description and html lang
+  App->>Button: Update aria-pressed
+  Note over Visitor,Page: Current section and keyboard focus are preserved

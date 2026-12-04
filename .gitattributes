@@ -1,0 +1,12 @@
+# Keep source and working documents consistent on Windows and hosting.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.pptx binary
+*.zip binary
+*.woff2 binary

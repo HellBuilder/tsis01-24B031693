@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitors can select KK, RU or EN using controls with data-testid lang-kk, lang-ru and lang-en; switching updates html lang, all essential content, labels and metadata without losing the current section.",high,1
+FR-02,FR,,"Visitors can navigate to intro, education, subjects, activities, projects, plans, contact and privacy sections using working internal links; each section uses its matching data-section value.",high,1
+FR-03,FR,,"The intro section shows the approved public name, short biography and interests accurately in all three languages.",high,1
+FR-04,FR,,Education and subjects describe the approved institution/program/year and selected subjects with brief learning descriptions in all three languages.,high,1
+FR-05,FR,,Activities and projects show only confirmed experiences or honest statements that no public examples are available; project links appear only when approved and valid.,high,1
+FR-06,FR,,Plans states the student's confirmed study or career goals in all three languages without claiming unearned qualifications or achievements.,high,1
+FR-07,FR,,"Contact provides one approved public professional HTTPS profile link with a descriptive label; no contact form, phone number or private contact data is collected or displayed.",high,1
+FR-08,FR,,"Privacy explains what the site publishes, that the site itself has no forms/accounts/analytics, and that external hosting or linked services may process data under their own policies.",high,1
+NFR-01,NFR,,"Responsiveness: all sections and controls remain usable at 375 px and desktop width (at least 1280 px), with no horizontal page scrolling or clipped essential content in KK/RU/EN.",high,2
+NFR-02,NFR,,"Usability: section names and language choices are clear; a first-time manual tester can find a project/activities description and the contact link without assistance, with observations recorded.",high,2
+NFR-03,NFR,,"Accessibility: use semantic landmarks and headings, keyboard-operable navigation and language controls, visible focus, text contrast at least 4.5:1 (3:1 for large text), and alt attributes on every image with meaningful descriptions or empty decorative alt text.",high,2
+NFR-04,NFR,,"Privacy: publish only approved content; exclude phone numbers, home addresses, grades, documents, private photos and third-party personal information; add no tracking or site-owned data collection.",high,1
+NFR-05,NFR,,"Security: deploy over HTTPS; use no insecure assets, exposed credentials, authentication or executable user input; external new-tab links use noopener; repository and history are checked for secrets before publication.",high,2
+NFR-06,NFR,,"Performance: no third-party runtime libraries, remote fonts or autoplay media; keep all files required for initial page display within a proposed 1 MB total and record actual sizes before launch.",medium,2
+NFR-07,NFR,,"Maintainability and compatibility: use UTF-8, viewport metadata, meaningful translated titles and clearly separated HTML/CSS/JS with centralized translations; verify core behavior in two available modern browsers and document the commands and known limitations.",high,2
+US-01,US,FR-01,"As a visitor, I want to choose my language so I can understand the whole site.",high,1
+AC-01,AC,US-01,"Given the site is open in any supported language, When I select each of KK/RU/EN, Then essential content, labels, title and html lang match the selected language and the current section remains available.",high,2
+US-02,US,FR-02,"As a visitor, I want clear navigation so I can find each required section quickly.",high,1
+AC-02,AC,US-02,"Given the homepage, When I activate each of the eight section links, Then its matching data-section block is reached and no link points to a missing target.",high,2
+US-03,US,FR-03,"As a potential collaborator, I want a truthful introduction so I can understand who the student is.",high,1
+AC-03,AC,US-03,"Given the intro section in any supported language, When I read it, Then it contains the approved public name and biography without unresolved placeholders or invented facts.",high,2
+US-04,US,FR-04,"As an academic visitor, I want education and subject information so I can understand the student's learning background.",high,1
+AC-04,AC,US-04,"Given education and subjects in any supported language, When I read them, Then the confirmed institution/program/year and selected subject descriptions are present with equivalent meaning and no private grades or documents.",high,2
+US-05,US,FR-05,"As a potential collaborator, I want honest project and activity examples so I can understand the student's experience.",high,1
+AC-05,AC,US-05,"Given activities and projects in any supported language, When I read the entries and follow any public project links, Then each claim is confirmed, links resolve, and unavailable public experience is stated honestly.",high,2
+US-06,US,FR-06,"As a visitor, I want to read future plans so I can understand the student's interests and direction.",high,1
+AC-06,AC,US-06,"Given the plans section in any supported language, When I read it, Then the confirmed goals are presented as future intentions rather than completed achievements.",high,2
+US-07,US,FR-07,"As a potential collaborator, I want a safe contact route so I can reach the student without disclosing information to this site.",high,1
+AC-07,AC,US-07,"Given the contact section in any supported language, When I activate the approved professional profile link, Then it opens the correct HTTPS profile and the site asks for no personal input.",high,2
+US-08,US,FR-08,"As a privacy-conscious visitor, I want to understand the site's data practices so I can decide whether to follow external links.",high,1
+AC-08,AC,US-08,"Given the privacy section in any supported language, When I read it, Then it accurately explains public content, the absence of site forms/accounts/analytics and the role of external hosting and linked services.",high,2

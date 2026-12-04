@@ -1,0 +1,8 @@
+flowchart LR
+  visitor[Visitor browser] --> html[index.html: semantic sections]
+  html --> css[styles.css: responsive layout]
+  html --> copy[content.js: KK/RU/EN dictionary]
+  html --> app[app.js: language switching]
+  app --> copy
+  app --> html
+  host[InfinityFree HTTPS: planned] -. serves static files .-> visitor
