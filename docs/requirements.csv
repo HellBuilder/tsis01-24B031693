@@ -2,7 +2,7 @@ id,type,parent,text,priority,iteration
 FR-01,FR,,"Visitors can select KK, RU or EN using controls with data-testid lang-kk, lang-ru and lang-en; switching updates html lang, all essential content, labels and metadata without losing the current section.",high,1
 FR-02,FR,,"Visitors can navigate to intro, education, subjects, activities, projects, plans, contact and privacy sections using working internal links; each section uses its matching data-section value.",high,1
 FR-03,FR,,"The intro section shows the approved public name, short biography and interests accurately in all three languages.",high,1
-FR-04,FR,,Education and subjects describe the approved institution/program/year and selected subjects with brief learning descriptions in all three languages.,high,1
+FR-04,FR,,Education and subjects describe the approved institution/program/year/previous high school and selected subjects with brief learning descriptions in all three languages.,high,1
 FR-05,FR,,Activities and projects show only confirmed experiences or honest statements that no public examples are available; project links appear only when approved and valid.,high,1
 FR-06,FR,,Plans states the student's confirmed study or career goals in all three languages without claiming unearned qualifications or achievements.,high,1
 FR-07,FR,,"Contact provides one approved public professional HTTPS profile link with a descriptive label; no contact form, phone number or private contact data is collected or displayed.",high,1
@@ -21,7 +21,7 @@ AC-02,AC,US-02,"Given the homepage, When I activate each of the eight section li
 US-03,US,FR-03,"As a potential collaborator, I want a truthful introduction so I can understand who the student is.",high,1
 AC-03,AC,US-03,"Given the intro section in any supported language, When I read it, Then it contains the approved public name and biography without unresolved placeholders or invented facts.",high,2
 US-04,US,FR-04,"As an academic visitor, I want education and subject information so I can understand the student's learning background.",high,1
-AC-04,AC,US-04,"Given education and subjects in any supported language, When I read them, Then the confirmed institution/program/year and selected subject descriptions are present with equivalent meaning and no private grades or documents.",high,2
+AC-04,AC,US-04,"Given education and subjects in any supported language, When I read them, Then the confirmed institution/program/year/previous high school and selected subject descriptions are present with equivalent meaning and no private grades or documents.",high,2
 US-05,US,FR-05,"As a potential collaborator, I want honest project and activity examples so I can understand the student's experience.",high,1
 AC-05,AC,US-05,"Given activities and projects in any supported language, When I read the entries and follow any public project links, Then each claim is confirmed, links resolve, and unavailable public experience is stated honestly.",high,2
 US-06,US,FR-06,"As a visitor, I want to read future plans so I can understand the student's interests and direction.",high,1

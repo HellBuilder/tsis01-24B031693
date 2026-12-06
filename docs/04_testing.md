@@ -10,7 +10,7 @@ Cases below are planned, not PASS results. `tests.csv` contains only checks actu
 | T-03 | AC-01 | language | Select EN after RU | English restored with current hash and focus preserved |
 | T-04 | AC-02 | navigation | Activate all eight section links | Each reaches its matching data-section target |
 | T-05 | AC-03 | content | Compare intro in each language against supplied facts | Name and DnD biography match; no invented claims |
-| T-06 | AC-04 | content | Inspect education and subjects | Education and approved subject descriptions are complete; currently subjects pending |
+| T-06 | AC-04 | content | Inspect education and subjects | Education including previous high school and approved subject descriptions are complete; high school and subjects currently pending |
 | T-07 | AC-05 | content | Inspect activities and projects; open any approved links | Only confirmed experiences; project availability confirmed; content currently pending |
 | T-08 | AC-06 | content | Inspect plans in all languages | Confirmed future goals shown; currently pending |
 | T-09 | AC-07 | contact | Activate approved professional profile link | Correct HTTPS profile opens; currently link pending |
@@ -46,10 +46,16 @@ No acceptance criterion is marked fully accepted without its remaining human/bro
 | AC-01 | T-01..03 | Language fixture PASS; T-26..29 resilience/parity PASS | Actual browser switching and translation review |
 | AC-02 | T-04 | T-18 source target check PASS | Activate links in a browser |
 | AC-03 | T-05 | Supplied name and DnD wording present in source | Student confirms all language meanings |
-| AC-04 | T-06 | Education present | Subject descriptions pending |
+| AC-04 | T-06 | Education present | Previous high school and subject descriptions pending |
 | AC-05 | T-07 | DnD activity present; project notice honest | Student confirms project content/availability |
 | AC-06 | T-08 | Short pending notice | Confirm and add future goals |
 | AC-07 | T-09 | No form or invented profile | Confirm and add HTTPS contact link |
 | AC-08 | T-10 | T-21 source privacy check PASS | Verify final host behavior and translated notice |
 
 Planned checks T-01..03 retain their IDs in the results register but explicitly identify fixture scope; browser execution remains pending. There are no invented FAIL rows for tests that have not run.
+
+## Update, 2026-12-06
+Local Edge smoke and screenshot inspection passed at 375/1280 px in all languages, including nav links, keyboard skip link and no-JavaScript fallback. Tests.csv records 29 cases: 25 PASS and four source-content FAIL (AC-04..07). Every AC now has recorded evidence; coverage does not mean acceptance. AC-03 English facts pass source inspection but multilingual approval remains pending. Read evidence/readiness-20261206.md for scope. Second-browser, full keyboard/accessibility, student, other-person and hosted checks are still open.
+
+## Latest content recheck, 2026-12-06
+All requested personal content is now supplied and implemented, including school, course projects, career aims and approved GitHub profile. T-44..48 record successful source-content rechecks after the four earlier failures. T-49..57 record successful local Edge reruns; see evidence/content-update-20261206.md. Historical rows remain unchanged. Translation/reflection approval, second-browser/full accessibility, other-person testing, teacher checkpoints and hosted checks remain open.

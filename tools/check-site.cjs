@@ -16,7 +16,7 @@ function check(id, ac, name, action) {
 }
 const attrs = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
 function makeFixture(dictionarySource = copySource) {
- const texts = [...html.matchAll(/data-copy="([^"]+)"[^>]*>([^<]*)</g)].map(m => ({dataset:{copy:m[1]},textContent:m[2]}));
+ const texts = [...html.matchAll(/data-copy="([^"]+)"[^>]*>([^<]*)</g)].map(m => ({dataset:{copy:m[1]},textContent:m[2].replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">")}));
  const labels = [...html.matchAll(/data-label="([^"]+)"/g)].map(m => ({dataset:{label:m[1]}, attributes:{}, setAttribute(k,v){this.attributes[k]=v;}}));
  const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map(([tag]) => {
    const attributes = Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
@@ -62,7 +62,7 @@ check("T-19","","Translation dictionary parity",()=>{
  return `${keys.length} keys in each language; linguistic review remains pending`;
 });
 check("T-20","","Local assets and metadata",()=>{
- for(const [,name] of html.matchAll(/(?:src|href)="([^"#][^"]*)"/g)){assert.ok(!name.includes(":"),name);assert.ok(fs.existsSync(path.join(src,name)),name);}
+ for(const [,name] of html.matchAll(/(?:src|href)="([^"#][^"]*)"/g)){if(name.startsWith("https://")){assert.equal(name,"https://github.com/HellBuilder");continue;}assert.ok(!name.includes(":"),name);assert.ok(fs.existsSync(path.join(src,name)),name);}
  assert.ok(html.includes('<meta charset="utf-8">'));assert.ok(html.includes('name="viewport"'));
  assert.equal((html.match(/<h1\b/g)||[]).length,1); assert.ok(html.includes('href="#main"')); assert.ok(html.includes('<main id="main"'));
  for(const [tag] of html.matchAll(/<img\b[^>]*>/g)) assert.ok(/\balt=/.test(tag));

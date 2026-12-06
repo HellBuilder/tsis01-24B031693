@@ -21,6 +21,9 @@ Iteration numbers denote planned primary delivery/verification: functional conte
 - Public GitHub repository name: `tsis01-<StudentID>`; student ID and final remote URL pending. Keep the requested local folder name.
 - InfinityFree free hosting/subdomain with HTTPS; upload only src/ contents to htdocs.
 - Preserve exact course filenames, schemas and IDs. Use UTF-8.
+- Commit completed submission.json at repository root before the final v1.0 tag; do not attach it to the form. The form includes the vibe-coding platform name.
+- Use exactly one group value: `Tue, 13 - 16`, `Tue, 16 - 19`, or `Thu, 14 - 17`.
+- Education includes previous high school as required by Lesson 14 pp.10/34. Name remains pending; a deliberate privacy omission needs recording and teacher clarification, not an invented school.
 - Language controls: data-testid="lang-kk", "lang-ru", "lang-en". Switching updates html lang. If a mobile menu is introduced, its trigger needs data-testid="menu"; the simpler default is visible wrapping navigation.
 - Sections use data-section="intro", "education", "subjects", "activities", "projects", "plans", "contact", "privacy".
 - Include UTF-8 charset, viewport metadata, a meaningful translated title and image alt attributes; no horizontal scrolling at 375 px.
@@ -58,7 +61,7 @@ The dates below are proposed work windows, not completed activity. Adjust around
 | B-08 | high | 2: Dec 4-6 | Complete reflection, report (including the actual role of AGENTS.md), AI evidence, slides, JSON and link files; review repository/privacy and release | Five final submission files, meaningful commit history, v1.0 tag SHA and actual form submission |
 
 ## Verification plan
-Prepare at least 12 executed test records covering: (1-3) each language and metadata, (4) eight-section navigation, (5) approved content and privacy, (6) 375 px mobile layout, (7) desktop layout, (8) keyboard/focus/contrast/alt text, (9) links and assets, (10) two-browser compatibility, (11) HTTPS/secrets and size budget, (12) hosted behavior and graceful JavaScript-unavailable fallback. Use additional rows where needed so AC-01..08 each appears at least once. Record another person's real task-based observations. Form/input validation and authentication are not applicable to the proposed scope; do not invent tests for absent features. Tests.csv remains an empty results register until test planning/execution; no results are claimed.
+Prepare at least 12 executed test records covering: (1-3) each language and metadata, (4) eight-section navigation, (5) approved content and privacy, (6) 375 px mobile layout, (7) desktop layout, (8) keyboard/focus/contrast/alt text, (9) links and assets, (10) two-browser compatibility, (11) HTTPS/secrets and size budget, (12) hosted behavior and graceful JavaScript-unavailable fallback. Use additional rows where needed so AC-01..08 each appears at least once. Record another person's real task-based observations. Form/input validation and authentication are not applicable to the proposed scope; do not invent tests for absent features. tests.csv contains the dated source/fixture results; browser/manual/hosted acceptance remains pending. Do not mistake fixture results for completed acceptance.
 
 The 1 MB initial asset target and two-browser check are proposed project quality targets, not quoted course thresholds. Confirm or revise them at the requirements checkpoint.
 
@@ -67,3 +70,8 @@ The student can explain the implementation and decisions. All approved requireme
 
 ## Changes after checkpoints
 No checkpoint has been recorded. After each real checkpoint, add the date, feedback, resulting requirement/backlog changes and supporting evidence to docs/08_checkpoints.md; update this baseline and CSV as needed.
+
+## Confirmed content update, 2026-12-06
+Official English name: Bakhtybay Zhengis; Kazakh: Бахтыбай Жеңіс. Student ID 24B031693 and group Tue, 16 - 19 are submission metadata only. The public English display name remains Zhengis Bakhtybay. Previous school: NIS, Nazarbayev Intellectual School of Pavlodar City. Web Development / Lost & Found website taught teamwork. Unreal Engine / Volcano Escape course project teaches consistency throughout a semester. The current DnD campaign is approaching two years and supports creativity and relaxation; this is a specific campaign duration, not a replacement claim about the entire hobby. No other courses, responsibilities, achievements or project URLs were inferred. The supplied repository is https://github.com/HellBuilder/SoftEngEndterm2026; required final name is tsis01-24B031693. Publication is planned by the student, not performed here. Career aim: cybersecurity or Big Data specialist, currently seeking opportunities. Approved public contact/profile: https://github.com/HellBuilder. Translation/reflection review, real checkpoints, classmates testing, accepted AI project URL and hosted release remain pending. Earlier dated status statements are historical.
+
+Current content status: all requested personal inputs are now supplied, including the cybersecurity/Big Data career aim and approved GitHub profile https://github.com/HellBuilder. No employment or qualification is claimed. Student review of translations/reflection, genuine evidence, repository naming, hosting and release still remain. Historical pending-input notes above describe earlier states.

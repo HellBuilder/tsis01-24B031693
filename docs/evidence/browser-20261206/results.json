@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-06",
+  "browser": "158.0.4370.61",
+  "mode": "local file URL, HTTP(S) blocked, headless Edge",
+  "results": [
+    {
+      "width": 1280,
+      "lang": "kk",
+      "result": "PASS",
+      "checks": "real browser language and selected state, eight sections, no horizontal overflow",
+      "metrics": {
+        "scroll": 1280,
+        "width": 1280,
+        "sections": 8
+      }
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "result": "PASS",
+      "checks": "real browser language and selected state, eight sections, no horizontal overflow",
+      "metrics": {
+        "scroll": 1280,
+        "width": 1280,
+        "sections": 8
+      }
+    },
+    {
+      "width": 1280,
+      "lang": "en",
+      "result": "PASS",
+      "checks": "real browser language and selected state, eight sections, no horizontal overflow",
+      "metrics": {
+        "scroll": 1280,
+        "width": 1280,
+        "sections": 8
+      }
+    },
+    {
+      "width": 1280,
+      "result": "PASS",
+      "checks": "eight navigation links, keyboard skip link, no runtime errors"
+    },
+    {
+      "width": 375,
+      "lang": "kk",
+      "result": "PASS",
+      "checks": "real browser language and selected state, eight sections, no horizontal overflow",
+      "metrics": {
+        "scroll": 375,
+        "width": 375,
+        "sections": 8
+      }
+    },
+    {
+      "width": 375,
+      "lang": "ru",
+      "result": "PASS",
+      "checks": "real browser language and selected state, eight sections, no horizontal overflow",
+      "metrics": {
+        "scroll": 375,
+        "width": 375,
+        "sections": 8
+      }
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "result": "PASS",
+      "checks": "real browser language and selected state, eight sections, no horizontal overflow",
+      "metrics": {
+        "scroll": 375,
+        "width": 375,
+        "sections": 8
+      }
+    },
+    {
+      "width": 375,
+      "result": "PASS",
+      "checks": "eight navigation links, keyboard skip link, no runtime errors"
+    },
+    {
+      "result": "PASS",
+      "checks": "JavaScript-disabled English content visible; language controls disabled"
+    }
+  ]
+}

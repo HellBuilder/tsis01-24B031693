@@ -29,3 +29,9 @@ All pending: HTTPS certificate, mixed content, assets, all language controls/met
 
 ## Hosting limitations
 Actual host limits and behavior have not been checked. Do not assume availability, HTTPS readiness or deployment success from local checks.
+
+## Local update, 2026-12-06
+No deployment occurred. Local Edge browser smoke now passed at 375/1280 px in all three languages; screenshots exist in evidence/browser-20261206. This supersedes the earlier statement that no browser screenshots exist. Local evidence does not satisfy hosted launch checks. See evidence/readiness-20261206.md.
+
+## Latest content recheck, 2026-12-06
+All requested personal content is now supplied and implemented, including school, course projects, career aims and approved GitHub profile. T-44..48 record successful source-content rechecks after the four earlier failures. T-49..57 record successful local Edge reruns; see evidence/content-update-20261206.md. Historical rows remain unchanged. Translation/reflection approval, second-browser/full accessibility, other-person testing, teacher checkpoints and hosted checks remain open.

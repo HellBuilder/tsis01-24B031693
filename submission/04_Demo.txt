@@ -1,6 +1,6 @@
-URL: pending; not published
+URL: pending; InfinityFree publication planned after checks
 Commit: v1.0 planned, not created or verified
 Test credentials: not required; no authentication
-Known limitations: missing subjects, projects, plans and contact content; translation, browser/manual and hosted checks pending.
-Local preview: open src/index.html from the repository. This is not a public demo URL.
-Status: draft; do not submit these placeholders.
+Known limitations: translation/reflection review, second-browser, human and hosted checks pending.
+Local preview: open src/index.html; this is not a public demo URL.
+Status: draft; do not submit placeholders.

@@ -1,12 +1,14 @@
 # Draft submission package
 
-Prepared locally on 2026-12-04. These files are drafts, not a completed submission.
+Refreshed locally on 6 December 2026 from the working sources, including supplied personal content, updated submission instructions and current local Edge checks. These files remain drafts because human reviews, complete AI stage evidence and deployment are outstanding.
 
-- 01_Report.pdf: 8 pages, requirements, design diagrams/wireframes, traceability, recorded checks and provisional reflection.
-- 03_AI_Evidence.pdf: 4 pages, two complete recorded delegated exchanges and review evaluation. Four stage templates remain incomplete.
-- 05_presentation.pptx: 6 editable slides summarizing the local prototype and pending work.
-- 02_Source.txt and 04_Demo.txt: existing link/demo placeholders.
+- 01_Report.pdf: 9 pages covering requirements, design, traceability, test history and a provisional 429-word reflection.
+- 03_AI_Evidence.pdf: 4 pages preserving two complete recorded delegated exchanges and review evaluation. Four required stage records remain incomplete.
+- 05_presentation.pptx: 6 editable slides describing development, features, testing and remaining work.
+- 02_Source.txt and 04_Demo.txt: supplied repository/platform details and pending launch fields.
 
-All PDF pages and presentation slides were rendered and inspected. Aptos 12 pt is used throughout. Generator metadata was removed. The two recorded AI exchanges were checked against PDF text for completeness.
+All PDF pages and all six slides were rendered and inspected. Typography remains Aptos 12 pt. Incidental generator metadata was removed. No publication, commit, tag or form submission was performed.
 
-Still pending: student content and translation approval, review of the first-person reflection, browser/manual/hosted testing, teacher checkpoints, six complete AI stages, identity/URLs, deployment, final v1.0 release and form submission. No publication is authorized or performed. Keep credentials out of this folder.
+Personal content and identity are supplied. Remaining: translation/reflection approval, second-browser and comprehensive accessibility checks, classmate testing, genuine teacher checkpoints, missing AI stage evidence, final repository naming, accepted Codex project URL, InfinityFree HTTPS deployment and hosted checks, then final release and form submission. See ../docs/completion-checklist.md.
+
+Keep the five required files here. Commit the completed root submission.json before v1.0. Do not attach JSON to the form. Keep credentials out of the repository.

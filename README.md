@@ -1,65 +1,34 @@
 # TSIS #01 personal website
 
-## Status
-Local prototype and design sources prepared on 2026-12-04. Required personal content and teacher checkpoints remain pending. No deployment or final submission is claimed.
+Local portfolio updated 6 December 2026. All requested personal facts are implemented; final human/hosted evidence and release remain incomplete.
 
-## Student
-- Submission full name: pending confirmation of the required official spelling.
-- Student ID and group: pending confirmation for submission; do not automatically display them on the website.
-- Public display name: Zhengis Bakhtybay.
-- Education: KBTU, Information Systems, third-year bachelor's student.
-- Supplied self-description: "Just a chill guy who plays and hosts DnD campaigns for the last 2–3 years."
-- Use DnD as an interest/activity; do not infer professional skills, achievements or projects.
+## Student and content
+- Official name: Bakhtybay Zhengis / Бахтыбай Жеңіс. Public English display: Zhengis Bakhtybay.
+- Submission ID: 24B031693. Group: Tue, 16 - 19. These are metadata, not displayed on the site.
+- KBTU, Information Systems, third-year bachelor's student; previous school NIS, Nazarbayev Intellectual School of Pavlodar City.
+- Web Development/Lost & Found taught teamwork; Unreal Engine/Volcano Escape teaches consistent work throughout a semester.
+- Current DnD campaign approaching two years, supporting creativity and relaxation.
+- Career aim: cybersecurity or Big Data specialist, currently seeking opportunities. Approved profile: https://github.com/HellBuilder.
 
-## Links
-- Website: not deployed.
-- Public repository URL: pending confirmation; the submission guide requires a GitHub repository named `tsis01-<StudentID>`.
-- AI platform/project URL: pending confirmation. This work uses Codex; the course's shareable project URL requirement must be resolved before submission.
-- The local folder remains `SoftEngEndterm2026` as requested.
+## Run and check
+Open src/index.html directly. No build, dependency installation, backend, login or server is needed. Plain HTML/CSS/JS supplies eight sections and KK/RU/EN switching.
 
-## Scope
-An original single-page portfolio using HTML, CSS and JavaScript with KK/RU/EN language switching. Required sections: introduction, education, subjects, activities, projects, plans, contact and privacy. No login, database, form processing, tracking or paid services are planned. Personal content is provisional until approved.
+- `node tools/check-site.cjs`: 15 source/DOM-fixture checks.
+- `node tools/check-submission.cjs`: metadata/schema and required filenames; three unresolved URL/naming items remain.
+- `tools/check-browser.cjs`: finite local browser checks using already available Playwright and installed Edge. Set PLAYWRIGHT_MODULE to the available module path if necessary. HTTP(S) blocked, browser closed after checks; saves screenshots/results.
+- `git diff --check` and `git status --short`: review local changes.
 
-## How to run
-Open `src/index.html` directly in a browser. Language switching works locally without a server. No dependency install or build is planned. Deployment copies only the contents of `src/` into InfinityFree `htdocs` and requires HTTPS.
+## Verification
+15 source checks pass. Latest Edge smoke passes at 375/1280 px in all languages, including dictionary/text parity, navigation, keyboard skip link, overflow and JavaScript-off fallback. Source assets total 27,408 bytes. Latest evidence: docs/evidence/content-update-20261206.md and browser-content-20261206/. Tests.csv retains earlier failures followed by successful content rechecks; passing local tests do not establish translation approval, human testing or hosted acceptance.
 
-## Commands and conventions
-- Review local changes with `git status --short` and `git diff --check`.
-- Keep template filenames, CSV column names and stable requirement IDs unchanged.
-- Save text as UTF-8 and keep KK/RU/EN content complete and consistent.
-- Use meaningful commits after each verified milestone, rather than one final upload.
-- Preserve exact real AI prompts/responses as work happens. Empty evidence templates are not evidence.
+## Submission
+Deadline: 6 December 2026, 23:59 UTC+5. The supplied repository is https://github.com/HellBuilder/SoftEngEndterm2026; final required name is tsis01-24B031693. No rename, push or deployment was performed. Local folder name stays unchanged. InfinityFree hosting with free subdomain and HTTPS is planned after checks.
 
-## Acceptance criteria
-See `docs/requirements.csv` and `docs/01_requirements.md`. The site must provide all eight required sections and browser-check markers, complete translations, keyboard access, mobile layout without horizontal scrolling at 375 px, and working HTTPS assets/links. Every acceptance criterion must map to a real test. The final submission needs at least 12 executed tests and another person's manual testing.
+Keep the five required files in submission/. Commit completed submission.json at root before creating v1.0; do not attach JSON to the form. The form needs ID, full name, exact group, site/repository URLs, full 40-character v1.0 SHA, vibe platform name and test login only if used. Recorded platform: Codex; accepted shareable project URL remains unresolved.
 
-## Repository map
-- `src/`: deployable website files; local prototype with HTML, CSS and JS.
-- `docs/01_requirements.md`: scope, risks, two-iteration backlog and definition of done.
-- `docs/requirements.csv`: stable FR, NFR, US and AC records.
-- `docs/02_content_privacy.md`: content questions, publication boundaries and consent.
-- `docs/03_design.md` through `08_checkpoints.md`: working design/evidence sources; pending stages stay pending.
-- `docs/tests.csv`: executed checks only; planned cases are in `docs/04_testing.md`.
-- `docs/diagrams/`, `docs/evidence/`: editable designs and genuine evidence.
-- `ai/`: two documented delegated exchanges (implementation and review); four stage templates remain incomplete.
-- `submission/`: final report, source link, AI evidence, demo link and presentation.
-- `LICENSES.md`: record every reused asset/component before publication.
-- `submission.json`: course schema; personal details and URLs remain unfilled.
+## Working records and remaining work
+docs/ contains requirements, content/privacy, design diagrams, test records, review, launch plan, reflection and checkpoints. ai/ preserves two complete delegated implementation/review exchanges; four stage templates remain incomplete. submission/ contains refreshed provisional artifacts, not a completed submission.
 
-## Submission cautions
-The deadline is 2026-12-06 at 23:59 UTC+5. Submit all five required files, the completed JSON and the full 40-character commit SHA of tag `v1.0` through the course form. The public repository must remain available through the end of the course.
+See docs/completion-checklist.md for translation/reflection approval, second-browser/accessibility and classmate tests, real teacher checkpoints, AI stage evidence, repository naming, hosting and release steps.
 
-At the owner's request, only `.gitignore` stays local through `.git/info/exclude`. `AGENTS.md` is included in the repository and its actual role will be described in the final report. Local ignore rules do not protect other clones; review every commit for sensitive material.
-
-This repository is intended to be public. Never commit passwords, tokens, test logins or private data. Every hosting platform and public project URL must work over HTTPS.
-
-## Local checks and line endings
-Run `node tools/check-site.cjs` if Node is available. `.gitattributes` keeps text files LF and treats media/PDF/PPTX as binary. This prevents routine Windows LF-to-CRLF warnings without changing global Git settings. No automatic commit or index normalization was performed.
-
-## Remaining content
-Subjects, project details, future plans and a public contact URL are pending. Their short notices are honest prototype content, not completed requirements. Translation wording needs review. No additional personal details are requested now.
-
-## Review status (2026-12-04)
-15 source/DOM-fixture checks pass. Missing/incomplete translation data now preserves the English fallback; two regression tests were verified against the earlier commit. Browser, human and hosted checks are still pending. See docs/05_ai_review.md for decisions and docs/report-source.md for a provisional report source. docs/07_reflection.md is a first-person draft requiring student approval. Do not publish or submit the current placeholders.
-## Draft artifacts (2026-12-04)
-The submission folder now contains an 8-page report, a 4-page AI evidence document and a 6-slide presentation. They are visibly marked drafts and preserve the incomplete evidence and content status. All pages/slides were rendered and inspected. Two recorded AI exchanges are preserved; four stages, browser/manual/hosted checks, teacher approvals and final release/submission remain pending. The first-person reflection requires student review. See submission/README.md.
+Preserve exact course filenames, CSV headers/IDs and UTF-8. Keep translations separate from presentation. Use only supplied facts. Never commit credentials, phone/address, grades, documents or private photos. Review history before public release. AGENTS.md is included; .gitignore remains locally excluded as previously requested. Back up before edits and preserve existing changes.
