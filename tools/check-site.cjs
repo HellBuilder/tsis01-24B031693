@@ -18,7 +18,7 @@ const attrs = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
 function makeFixture(dictionarySource = copySource) {
  const texts = [...html.matchAll(/data-copy="([^"]+)"[^>]*>([^<]*)</g)].map(m => ({dataset:{copy:m[1]},textContent:m[2].replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">")}));
  const labels = [...html.matchAll(/data-label="([^"]+)"/g)].map(m => ({dataset:{label:m[1]}, attributes:{}, setAttribute(k,v){this.attributes[k]=v;}}));
- const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map(([tag]) => {
+ const buttons = [...html.matchAll(/<button\b[^>]*>/g)].filter(([tag]) => /data-language=/.test(tag)).map(([tag]) => {
    const attributes = Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
    return {dataset:{language:attributes["data-language"]}, disabled:/\sdisabled(?:\s|>)/.test(tag), attributes,
      setAttribute(k,v){this.attributes[k]=v;},addEventListener(event,callback){this[event]=callback;}};
@@ -75,8 +75,8 @@ check("T-21","AC-08","Privacy and runtime API inspection",()=>{
  return "No forms, embedded services, storage/network APIs or insecure asset URLs in site code; hosting not checked";
 });
 check("T-22","","Initial file size budget",()=>{
- const bytes=["index.html","styles.css","content.js","app.js"].reduce((sum,file)=>sum+fs.statSync(path.join(src,file)).size,0);
- assert.ok(bytes<=1_000_000);return `${bytes} bytes across four initial files, below proposed 1 MB budget`;
+ const bytes=["index.html","styles.css","content.js","app.js","dice.js"].reduce((sum,file)=>sum+fs.statSync(path.join(src,file)).size,0);
+ assert.ok(bytes<=1_000_000);return `${bytes} bytes across five initial files, below proposed 1 MB budget`;
 });
 check("T-23","","No-JavaScript fallback source",()=>{
  assert.ok(html.includes('<noscript>'));assert.ok(html.includes('Zhengis Bakhtybay'));assert.ok(html.includes('Third-year bachelor'));
@@ -92,7 +92,7 @@ check("T-24","","Palette text contrast",()=>{
  return `Text palette minimum ${Math.min(...ratios).toFixed(2)}:1; does not replace full visual accessibility review`;
 });
 check("T-25","","LF text and responsive rules",()=>{
- for(const file of ["index.html","styles.css","content.js","app.js"]){assert.ok(!fs.readFileSync(path.join(src,file)).includes(13),file);}
+ for(const file of ["index.html","styles.css","content.js","app.js","dice.js"]){assert.ok(!fs.readFileSync(path.join(src,file)).includes(13),file);}
  assert.ok(css.includes('@media (max-width:760px)'));assert.ok(css.includes('prefers-reduced-motion'));assert.ok(css.includes(':focus-visible'));
  return "LF site files; mobile, reduced-motion and focus rules present; layout needs browser verification";
 });

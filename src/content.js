@@ -47,7 +47,10 @@ window.portfolioContent = {
     "footer": "Zhengis Bakhtybay · Personal website",
     "top": "Back to top",
     "noscript": "JavaScript is off. You can read the English version and use all section links; language switching needs JavaScript.",
-    "contactLink": "Visit my GitHub profile"
+    "contactLink": "Visit my GitHub profile",
+    "diceRoll": "Roll d20",
+    "diceReady": "Ready to roll.",
+    "diceResult": "Roll {count}: {value} out of 20."
   },
   "ru": {
     "title": "Zhengis Bakhtybay | Личный сайт",
@@ -96,7 +99,10 @@ window.portfolioContent = {
     "footer": "Zhengis Bakhtybay · Личный сайт",
     "top": "Наверх",
     "noscript": "JavaScript отключён. Английская версия и ссылки на разделы доступны; для смены языка нужен JavaScript.",
-    "contactLink": "Мой профиль на GitHub"
+    "contactLink": "Мой профиль на GitHub",
+    "diceRoll": "Бросить d20",
+    "diceReady": "Можно бросать.",
+    "diceResult": "Бросок {count}: {value} из 20."
   },
   "kk": {
     "title": "Бахтыбай Жеңіс | Жеке сайт",
@@ -145,6 +151,9 @@ window.portfolioContent = {
     "footer": "Бахтыбай Жеңіс · Жеке сайт",
     "top": "Жоғарыға",
     "noscript": "JavaScript өшірулі. Ағылшын нұсқасын оқып, бөлім сілтемелерін қолдануға болады; тіл ауыстыру үшін JavaScript қажет.",
-    "contactLink": "GitHub профиліме өту"
+    "contactLink": "GitHub профиліме өту",
+    "diceRoll": "d20 лақтыру",
+    "diceReady": "Лақтыруға дайын.",
+    "diceResult": "{count}-лақтыру: 20-дан {value}."
   }
 };

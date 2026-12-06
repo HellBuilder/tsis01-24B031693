@@ -1,33 +1,18 @@
 # Design
 
-Local prototype, 2026-12-04. Teacher design approval is pending.
+Submission version, 6 December 2026. Teacher design approval did not occur.
 
-## Sitemap and wireframes
-See diagrams/sitemap.mmd and diagrams/wireframes.md. One page contains all eight sections. Navigation wraps on narrow screens; no hidden mobile menu is needed.
+## Structure and architecture
+One page contains eight sections with visible wrapping navigation. Editable sitemap, desktop/mobile wireframes, language sequence and component diagrams are in diagrams/. index.html provides semantic sections and an English fallback; styles.css controls appearance; content.js centralizes KK/RU/EN strings; app.js updates page content and metadata; dice.js handles the d20. InfinityFree serves these five static files over HTTPS.
 
-## UML diagrams
-Editable sequence and component sources: diagrams/language-sequence.mmd and diagrams/components.mmd.
+## Language and interaction
+Language buttons update html lang, title, description, visible text and aria-pressed without losing the section. No preference is stored. The SVG die is a native button: click, Enter or Space rolls 1-20. Its polite live result includes a roll count so repeated values still produce changed text. Changing language preserves the number and translates the result. Motion is skipped for prefers-reduced-motion. Without JavaScript, English and navigation remain readable while interactive controls stay disabled.
 
-## Architecture and page structure
-src/index.html contains semantic sections and a readable English fallback. styles.css owns layout and appearance. content.js holds KK/RU/EN copy. app.js changes text, accessible labels, title, description and html lang when a language button is clicked. No framework, network fetch, build, backend or storage is required.
+## Decisions and trade-offs
+- Plain static files avoid build/dependency/backend setup, but content and translations require manual edits.
+- One page and visible navigation reduce interaction complexity, but eight links wrap on mobile.
+- The original SVG die reflects the supplied DnD interest and now provides a small interactive feature. Math.random is suitable for this informal demonstrator; it is not a cryptographic random service.
+- No storage/forms/accounts/analytics minimizes data handling. The hosting provider and linked GitHub service may process requests independently.
 
-## Navigation
-Eight ordinary anchor links target the required section IDs. A skip link goes to main content. Controls remain keyboard accessible. Visible wrapping navigation avoids a separate mobile-menu interaction.
-
-## Language switching
-English is the provisional default. Buttons retain native language labels, update aria-pressed, and keep the current hash and focus. No preference is stored. If JavaScript is disabled, the English content and navigation remain readable and language buttons stay disabled.
-
-## Storage
-None. No forms, cookies, localStorage or analytics. The eventual host may log requests independently.
-
-## Design decisions and trade-offs
-- Plain static files keep hosting and local review simple; future content edits require editing the translation dictionary.
-- One page and visible navigation reduce clicks; the eight links wrap into several rows on mobile.
-- A dark slate palette, warm gold accents and an original geometric die reference the confirmed DnD interest without inventing project achievements. No personal photo or downloaded assets are needed.
-- Missing subjects, projects, plans and contact details use honest short notices. These sections are functional layout previews, not completed content requirements.
-
-## Reused components
-No third-party code, images, fonts or packages. The decorative die is inline SVG created for this page. System fonts avoid external requests.
-
-## Report evidence
-AGENTS.md supplied project constraints, content boundaries and checking guidance. Include its real role in the final report; no teacher approval or completed report is claimed.
+## Assets and verification
+No third-party runtime code, external fonts or downloaded artwork is used. Sources and owners are recorded in LICENSES.md. Source checks, local Edge screenshots, d20 checks and bounded hosted smoke are retained in evidence/. These records do not constitute teacher or independent human approval.

@@ -1,19 +1,17 @@
-# Remaining completion checklist
+# Student submission actions and known gaps
 
-Current as of 6 December 2026. Deadline: 23:59 UTC+5.
+Submission prepared on 6 December 2026. Deadline: 23:59 UTC+5. Site: https://24b031693.freedev.app/. Repository: https://github.com/HellBuilder/tsis01-24B031693.
 
-All requested personal content is supplied and implemented: official identity, school, selected course/project examples, DnD activity, career aims and approved GitHub profile. No further personal facts are currently needed.
+## Student actions
+1. Review translations, reflection and the code/decisions you may need to explain.
+2. Submit one Microsoft Forms response from the Teams assignment before the deadline. Use student ID 24B031693, full name Bakhtybay Zhengis, group exactly Tue, 16 - 19, the site/repository URLs above, the full 40-character v1.0 SHA returned with this package, platform Codex, and no test credentials (no login).
+3. Do not attach submission.json to the form. It is committed at repository root before v1.0. Keep the repository public through the end of the course.
+4. If the form requires an AI project URL, disclose that no shareable Codex project URL is available and ask the teacher how to record that. Do not invent a URL.
 
-1. Student reviews KK/RU/EN wording, the provisional reflection, and code/design explanations.
-2. Complete second-browser and comprehensive accessibility checks. Local Edge smoke at 375/1280 px has passed after the latest content changes.
-3. Arrange a real classmate/other-person test and record actual observations with consent.
-4. Record the five genuine teacher checkpoints or clarify missing checkpoints with the teacher.
-5. Complete genuine AI evidence across all six required stages. Only two complete historical exchanges are currently preserved; do not reconstruct absent history.
-6. Resolve final public GitHub name: supplied HellBuilder/SoftEngEndterm2026 differs from required tsis01-24B031693. No rename/push has occurred here.
-7. Confirm an accepted AI project URL for Codex with the teacher. Codex is the recorded AI coding platform; do not invent a share link.
-8. After publication/account authorization, deploy src/ to InfinityFree htdocs using a free subdomain and HTTPS. Test all languages, desktop/mobile layout, links/assets and external contact URL in the hosted environment; record launch screenshots/date/limits.
-9. Finish report, AI evidence, demo/source files and slides from final records. Current refreshed artifacts remain drafts because launch/human/stage evidence is incomplete.
-10. Complete and commit root submission.json before tagging v1.0. Group is exactly Tue, 16 - 19. Run source and metadata checks; review files/history for sensitive content. Preserve real incremental commit history.
-11. Push v1.0 when final work is accepted; obtain its full 40-character SHA. Submit one course Microsoft Forms response with ID, full name, group, website/repository URLs, SHA, vibe platform name and test login only if implemented. Do not attach JSON. Keep repository public through course end.
+## Acknowledged incomplete course requirements
+- Five teacher checkpoints did not occur; all remain pending.
+- Classmate/other-person testing was explicitly skipped at the student's request.
+- Only two complete AI exchanges are preserved; four stage records are incomplete.
+- Translation/reflection approval and comprehensive accessibility/second-browser comparison are not recorded. Hosted smoke is limited and has no saved hosted screenshot.
 
-No account credentials belong in the repository or evidence. Human testing, approvals, public URL verification and submission are not claimed by this checklist.
+The student chose to finalize and submit with these limitations. Packaging and release do not convert missing evidence into completed requirements.

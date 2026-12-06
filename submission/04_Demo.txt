@@ -1,6 +1,5 @@
-URL: pending; InfinityFree publication planned after checks
-Commit: v1.0 planned, not created or verified
+URL: https://24b031693.freedev.app/
+Commit: v1.0
 Test credentials: not required; no authentication
-Known limitations: translation/reflection review, second-browser, human and hosted checks pending.
-Local preview: open src/index.html; this is not a public demo URL.
-Status: draft; do not submit placeholders.
+Known limitations: five teacher checkpoints pending; classmate test skipped; only two of six AI exchange stages documented; no shareable Codex project URL; translation/reflection approval and comprehensive accessibility/browser coverage not recorded.
+Hosted smoke verified on 6 December 2026: HTTPS, KK/RU/EN at desktop/mobile widths, d20 click/Enter and contact navigation. See docs/evidence/hosted-smoke-20261206.md for exact scope.

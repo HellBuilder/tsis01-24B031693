@@ -2,8 +2,8 @@
   "student_id": "24B031693",
   "full_name": "Bakhtybay Zhengis",
   "group": "Tue, 16 - 19",
-  "site_url": "https://",
-  "repo_url": "https://github.com/HellBuilder/SoftEngEndterm2026",
+  "site_url": "https://24b031693.freedev.app/",
+  "repo_url": "https://github.com/HellBuilder/tsis01-24B031693",
   "release_tag": "v1.0",
   "vibe_platform": "Codex",
   "vibe_project_url": "",
@@ -14,12 +14,11 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Local prototype; no hosted InfinityFree checks or release yet.",
-    "KK/RU/EN wording and first-person reflection need student review.",
-    "Local Edge smoke passed; second-browser, full accessibility and another-person checks remain pending.",
-    "Teacher checkpoints and four of six AI stage records remain incomplete.",
-    "Supplied repository name SoftEngEndterm2026 differs from required tsis01-24B031693; no rename/push performed.",
-    "Site URL, accepted AI project URL and final v1.0 tag remain pending.",
-    "Draft report, AI evidence and presentation require final review and completion."
+    "All five teacher checkpoints did not occur and remain pending.",
+    "Another-person/classmate usability test was explicitly skipped by the student; this course requirement is unmet.",
+    "Only two complete AI exchanges are preserved; planning, testing, debugging and refactoring stage records remain incomplete.",
+    "No suitable shareable Codex project URL is available; vibe_project_url is blank rather than invented.",
+    "Student translation/reflection approval and comprehensive accessibility/second-browser comparison are not recorded.",
+    "Hosted smoke passed within documented scope; no saved hosted screenshot, exhaustive navigation or external-link reachability test is claimed."
   ]
 }

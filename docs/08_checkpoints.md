@@ -1,6 +1,6 @@
 # Supervision checkpoints
 
-No teacher checkpoint has occurred or been evidenced in this repository. The fields below are pending, not approvals. Record the actual date, feedback, decisions, resulting changes and evidence after each checkpoint.
+On 6 December 2026, the student explicitly confirmed that no teacher checkpoints had taken place. All five remain pending; this is an acknowledged incomplete requirement, not an approval. The fields below are pending, not approvals. Record the actual date, feedback, decisions, resulting changes and evidence after each checkpoint.
 
 ## 01 Requirements
 - Status: pending teacher review.
@@ -19,11 +19,11 @@ No teacher checkpoint has occurred or been evidenced in this repository. The fie
 - Actual date / teacher feedback / changes / evidence: pending.
 
 ## 04 Quality
-- Status: source review and 15 local source/fixture checks prepared on 2026-12-04; teacher review, browser checks and another-person test pending.
+- Status: source review and 15 local source/fixture checks prepared on 2026-12-04; teacher review and another-person test pending. Local Edge checks were subsequently recorded on 6 December.
 - Review: traceability, executed tests, manual tester observations, defects and verified AI review decisions.
 - Actual date / teacher feedback / changes / evidence: pending.
 
 ## 05 Launch
-- Status: not started.
+- Status: pending teacher review; public launch occurred on 6 December 2026, but no teacher launch review occurred.
 - Review: public HTTPS URL, final evidence, reflection and short demonstration.
 - Actual date / teacher feedback / changes / evidence: pending.

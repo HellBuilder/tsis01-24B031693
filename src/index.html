@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="content.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="dice.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main" data-copy="skip">Skip to content</a>
@@ -32,12 +33,16 @@
       </div>
       <div class="hero-art">
         <p class="art-label" data-copy="heroLabel">A place for a good story</p>
+        <button class="dice-button" type="button" data-testid="roll-d20" disabled>
         <svg class="die" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
           <circle cx="160" cy="160" r="141" class="orbit"/>
           <path d="M160 35 274 102 274 225 160 289 46 225 46 102Z" class="outline"/>
           <path d="M160 35 105 126 215 126Z M46 102 105 126 46 225 M274 102 215 126 274 225 M105 126 160 231 215 126 M46 225 160 231 274 225 M160 231 160 289 M160 35 215 126 274 102 M160 35 105 126 46 102" class="facets"/>
-          <text x="160" y="175" text-anchor="middle">20</text>
+          <text x="160" y="175" text-anchor="middle" data-dice-face>20</text>
         </svg>
+        <span class="dice-action" data-copy="diceRoll">Roll d20</span>
+        </button>
+        <p class="dice-result" role="status" aria-live="polite" aria-atomic="true" data-dice-result>Ready to roll.</p>
         <p class="art-caption" data-copy="heroCaption">Away from the screen, around the table.</p>
       </div>
     </section>

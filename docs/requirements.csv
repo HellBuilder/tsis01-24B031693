@@ -30,3 +30,6 @@ US-07,US,FR-07,"As a potential collaborator, I want a safe contact route so I ca
 AC-07,AC,US-07,"Given the contact section in any supported language, When I activate the approved professional profile link, Then it opens the correct HTTPS profile and the site asks for no personal input.",high,2
 US-08,US,FR-08,"As a privacy-conscious visitor, I want to understand the site's data practices so I can decide whether to follow external links.",high,1
 AC-08,AC,US-08,"Given the privacy section in any supported language, When I read it, Then it accurately explains public content, the absence of site forms/accounts/analytics and the role of external hosting and linked services.",high,2
+FR-09,FR,,"Visitor can roll a d20 using a native button; each result is 1-20, announced in the selected language, preserved when switching languages, and respects reduced motion.",medium,2
+US-09,US,FR-09,"As a visitor, I want to roll the displayed die using pointer or keyboard so I can interact with the DnD-themed page.",medium,2
+AC-09,AC,US-09,"Given the d20 control, When I click or use Enter/Space, Then a 1-20 result is displayed and announced; switching KK/RU/EN preserves the number and localizes the message; reduced motion suppresses animation.",medium,2

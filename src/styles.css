@@ -76,3 +76,10 @@ footer p { margin:0; }
  .contact h2 { font-size:2.3rem; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+/* The original die artwork is the native keyboard-accessible roll control. */
+.dice-button { display:block; width:100%; padding:0; border:0; border-radius:.4rem; background:transparent; color:var(--accent); cursor:pointer; }
+.dice-action { display:inline-block; margin-top:.5rem; min-height:44px; padding:.45rem 1rem; border:1px solid var(--accent); border-radius:.3rem; }
+.dice-button:hover .dice-action { background:var(--accent); color:var(--bg); }
+.dice-result { color:var(--text); font-size:.95rem; min-height:3.3em; margin:1rem 0 0; }
+@media (prefers-reduced-motion:reduce) { .dice-button .die { animation:none; transition:none; } }

@@ -1,6 +1,5 @@
-Repository supplied by student: https://github.com/HellBuilder/SoftEngEndterm2026
-Required final repository name: tsis01-24B031693
-Repository URL/visibility not checked; no rename or push performed.
-Vibe platform: Codex
-Vibe platform project: pending accepted shareable project URL
-Status: draft; final repository naming and project URL unresolved.
+Repository: https://github.com/HellBuilder/tsis01-24B031693
+Vibe-coding platform: Codex
+Vibe platform project URL: unavailable; no suitable shareable Codex project URL was provided.
+Release: v1.0 (the submitted form uses its full 40-character commit SHA)
+Known evidence gaps: two of six AI stage records; five teacher checkpoints pending; classmate test skipped.

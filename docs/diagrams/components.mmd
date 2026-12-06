@@ -3,6 +3,9 @@ flowchart LR
   html --> css[styles.css: responsive layout]
   html --> copy[content.js: KK/RU/EN dictionary]
   html --> app[app.js: language switching]
+  html --> dice[dice.js: d20 and live result]
   app --> copy
   app --> html
-  host[InfinityFree HTTPS: planned] -. serves static files .-> visitor
+  dice --> copy
+  dice --> html
+  host[InfinityFree HTTPS] -. serves five static files .-> visitor

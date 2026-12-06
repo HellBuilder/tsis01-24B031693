@@ -1,34 +1,25 @@
 # TSIS #01 personal website
 
-Local portfolio updated 6 December 2026. All requested personal facts are implemented; final human/hosted evidence and release remain incomplete.
+Submission version, 6 December 2026. Live HTTPS site: https://24b031693.freedev.app/. Public repository: https://github.com/HellBuilder/tsis01-24B031693. Release: v1.0.
 
-## Student and content
-- Official name: Bakhtybay Zhengis / Бахтыбай Жеңіс. Public English display: Zhengis Bakhtybay.
-- Submission ID: 24B031693. Group: Tue, 16 - 19. These are metadata, not displayed on the site.
-- KBTU, Information Systems, third-year bachelor's student; previous school NIS, Nazarbayev Intellectual School of Pavlodar City.
-- Web Development/Lost & Found taught teamwork; Unreal Engine/Volcano Escape teaches consistent work throughout a semester.
-- Current DnD campaign approaching two years, supporting creativity and relaxation.
-- Career aim: cybersecurity or Big Data specialist, currently seeking opportunities. Approved profile: https://github.com/HellBuilder.
+## Student and scope
+Bakhtybay Zhengis / Бахтыбай Жеңіс, ID24B031693, group exactly Tue, 16 - 19. Public English display: Zhengis Bakhtybay. KBTU Information Systems, third year; NIS Pavlodar; Lost & Found and Volcano Escape course projects; DnD activity; cybersecurity/Big Data career aims. Approved contact: https://github.com/HellBuilder. ID/group are submission metadata, not website content.
 
-## Run and check
-Open src/index.html directly. No build, dependency installation, backend, login or server is needed. Plain HTML/CSS/JS supplies eight sections and KK/RU/EN switching.
+Five static files implement eight sections, KK/RU/EN switching, English fallback and an accessible rollable d20. No dependencies, server build, login, forms, storage or analytics. Open src/index.html locally or the public URL. Deploy only src/ contents to InfinityFree htdocs.
 
-- `node tools/check-site.cjs`: 15 source/DOM-fixture checks.
-- `node tools/check-submission.cjs`: metadata/schema and required filenames; three unresolved URL/naming items remain.
-- `tools/check-browser.cjs`: finite local browser checks using already available Playwright and installed Edge. Set PLAYWRIGHT_MODULE to the available module path if necessary. HTTP(S) blocked, browser closed after checks; saves screenshots/results.
-- `git diff --check` and `git status --short`: review local changes.
+## Checks and conventions
+- node tools/check-site.cjs: 15 source/fixture checks.
+- node tools/check-d20.cjs: finite local Edge feature tests; requires already available Playwright, with PLAYWRIGHT_MODULE if needed. No install is required by this project.
+- node tools/check-browser.cjs: local desktop/mobile smoke. Browser scripts block HTTP(S), save evidence and close afterward.
+- node tools/check-submission.cjs: schema/file readiness; it reports the genuinely missing vibe_project_url.
+- git diff --check and git status --short before committing.
 
-## Verification
-15 source checks pass. Latest Edge smoke passes at 375/1280 px in all languages, including dictionary/text parity, navigation, keyboard skip link, overflow and JavaScript-off fallback. Source assets total 27,408 bytes. Latest evidence: docs/evidence/content-update-20261206.md and browser-content-20261206/. Tests.csv retains earlier failures followed by successful content rechecks; passing local tests do not establish translation approval, human testing or hosted acceptance.
+Use UTF-8, exact course filenames/CSV headers and stable IDs. Keep translations separate. Preserve supplied facts, backups and existing changes. No credentials or private personal documents belong in the repository. AGENTS.md records actual project guidance; .gitignore remains locally excluded as previously requested.
+
+## Evidence and limitations
+docs/tests.csv has49 executed cases:45PASS and4 historical content FAIL followed by successful rechecks. Latest source checks pass; five assets total30,479bytes. Local Edge and hosted smoke are documented in docs/evidence/; neither is comprehensive acceptance.
+
+All five teacher checkpoints did not occur and remain pending. The student skipped the required classmate/other-person test. Only2 of6 AI stage exchanges are complete; no shareable Codex project URL is available. Translation/reflection approval and comprehensive accessibility/second-browser comparison are not recorded. Hosted smoke has no saved hosted screenshot. These are disclosed unmet requirements.
 
 ## Submission
-Deadline: 6 December 2026, 23:59 UTC+5. The supplied repository is https://github.com/HellBuilder/SoftEngEndterm2026; final required name is tsis01-24B031693. No rename, push or deployment was performed. Local folder name stays unchanged. InfinityFree hosting with free subdomain and HTTPS is planned after checks.
-
-Keep the five required files in submission/. Commit completed submission.json at root before creating v1.0; do not attach JSON to the form. The form needs ID, full name, exact group, site/repository URLs, full 40-character v1.0 SHA, vibe platform name and test login only if used. Recorded platform: Codex; accepted shareable project URL remains unresolved.
-
-## Working records and remaining work
-docs/ contains requirements, content/privacy, design diagrams, test records, review, launch plan, reflection and checkpoints. ai/ preserves two complete delegated implementation/review exchanges; four stage templates remain incomplete. submission/ contains refreshed provisional artifacts, not a completed submission.
-
-See docs/completion-checklist.md for translation/reflection approval, second-browser/accessibility and classmate tests, real teacher checkpoints, AI stage evidence, repository naming, hosting and release steps.
-
-Preserve exact course filenames, CSV headers/IDs and UTF-8. Keep translations separate from presentation. Use only supplied facts. Never commit credentials, phone/address, grades, documents or private photos. Review history before public release. AGENTS.md is included; .gitignore remains locally excluded as previously requested. Back up before edits and preserve existing changes.
+All five required files are in submission/. Root submission.json is committed before v1.0, not attached to the form. The student submits identity, exact group, site/repository URLs, the full40-character tag commit SHA, platform Codex and no login credentials. Deadline:6 December2026,23:59UTC+5. See docs/completion-checklist.md for student actions and known gaps. Keep the repository public through the end of the course.
