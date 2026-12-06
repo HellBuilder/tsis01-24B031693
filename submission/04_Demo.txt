@@ -1,4 +1,6 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: pending; not published
+Commit: v1.0 planned, not created or verified
+Test credentials: not required; no authentication
+Known limitations: missing subjects, projects, plans and contact content; translation, browser/manual and hosted checks pending.
+Local preview: open src/index.html from the repository. This is not a public demo URL.
+Status: draft; do not submit these placeholders.

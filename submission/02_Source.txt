@@ -1,2 +1,4 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: pending confirmed public GitHub URL
+Vibe platform: Codex
+Vibe platform project: pending accepted shareable project URL
+Status: draft; do not submit these placeholders.

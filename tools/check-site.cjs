@@ -14,16 +14,28 @@ function check(id, ac, name, action) {
   try { const detail = action() || "Check passed"; console.log(JSON.stringify({id,ac,name,result:"PASS",detail})); }
   catch (error) { failures++; console.log(JSON.stringify({id,ac,name,result:"FAIL",detail:error.message})); }
 }
-const attrs = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
-const texts = [...html.matchAll(/data-copy="([^"]+)"/g)].map(m => ({dataset:{copy:m[1]},textContent:""}));
-const labels = [...html.matchAll(/data-label="([^"]+)"/g)].map(m => ({dataset:{label:m[1]}, attributes:{}, setAttribute(k,v){ this.attributes[k]=v; }}));
-const buttons = ["kk","ru","en"].map(language => ({dataset:{language}, disabled:true, attributes:{}, setAttribute(k,v){this.attributes[k]=v;},addEventListener(event,callback){this[event]=callback;}}));
-const description = {content:""};
-const document = {documentElement:{lang:"en"}, title:"", activeElement:buttons[0], querySelector(selector){ assert.equal(selector,'meta[name="description"]'); return description; }, querySelectorAll(selector){ return ({"[data-language]":buttons,"[data-copy]":texts,"[data-label]":labels})[selector]; }};
-const context = vm.createContext({window:{},document});
-vm.runInContext(copySource,context);
+const attrs = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+function makeFixture(dictionarySource = copySource) {
+ const texts = [...html.matchAll(/data-copy="([^"]+)"[^>]*>([^<]*)</g)].map(m => ({dataset:{copy:m[1]},textContent:m[2]}));
+ const labels = [...html.matchAll(/data-label="([^"]+)"/g)].map(m => ({dataset:{label:m[1]}, attributes:{}, setAttribute(k,v){this.attributes[k]=v;}}));
+ const buttons = [...html.matchAll(/<button\b[^>]*>/g)].map(([tag]) => {
+   const attributes = Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
+   return {dataset:{language:attributes["data-language"]}, disabled:/\sdisabled(?:\s|>)/.test(tag), attributes,
+     setAttribute(k,v){this.attributes[k]=v;},addEventListener(event,callback){this[event]=callback;}};
+ });
+ const description={content:html.match(/name="description" content="([^"]*)"/)[1]};
+ const document={documentElement:{lang:"en"},title:html.match(/<title>([^<]*)<\/title>/)[1], activeElement:buttons[0],
+   querySelector(selector){assert.equal(selector,'meta[name="description"]');return description;},
+   querySelectorAll(selector){return ({"[data-language]":buttons,"[data-copy]":texts,"[data-label]":labels})[selector];}};
+ const location={hash:"#activities"};
+ const context=vm.createContext({window:{},document,location});
+ if(dictionarySource)vm.runInContext(dictionarySource,context);
+ return {context,document,description,texts,labels,buttons,location};
+}
+const fixture=makeFixture();
+const {context,document,description,texts,labels,buttons}=fixture;
 vm.runInContext(appSource,context);
-const copy = context.window.portfolioContent;
+const copy=context.window.portfolioContent;
 for (const [index,language] of ["kk","ru","en"].entries()) {
  check(`T-0${index+1}`,"AC-01",`${language} language logic in DOM fixture`,()=>{
   const active = document.activeElement; buttons.find(b=>b.dataset.language===language).click();
@@ -31,7 +43,7 @@ for (const [index,language] of ["kk","ru","en"].entries()) {
   for(const node of texts) { assert.equal(node.textContent,copy[language][node.dataset.copy]); assert.ok(node.textContent); }
   for(const node of labels) assert.equal(node.attributes["aria-label"],copy[language][node.dataset.label]);
   for(const b of buttons){assert.equal(b.attributes["aria-pressed"],String(b.dataset.language===language));assert.equal(b.disabled,false);}
-  assert.equal(document.activeElement,active);
+  assert.equal(document.activeElement,active); assert.equal(fixture.location.hash,"#activities");
   return "Logic fixture: translated text, labels, metadata, html lang and selected state; browser check remains separate";
  });
 }
@@ -74,12 +86,38 @@ check("T-23","","No-JavaScript fallback source",()=>{
 });
 function luminance(hex){ const c=hex.match(/\w\w/g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return c[0]*.2126+c[1]*.7152+c[2]*.0722; }
 check("T-24","","Palette text contrast",()=>{
- const ratios=[];for(const fg of ["f1f2ed","b6c0c3","e7be78"]){for(const bg of ["11191e","19242a"]){const a=luminance(fg),b=luminance(bg),ratio=(Math.max(a,b)+.05)/(Math.min(a,b)+.05);assert.ok(ratio>=4.5);ratios.push(ratio);}}
+ const palette=Object.fromEntries([...css.matchAll(/--(bg|panel|text|muted|accent):\s*#([0-9a-f]{6})/gi)].map(m=>[m[1],m[2]]));
+ assert.equal(Object.keys(palette).length,5);
+ const ratios=[];for(const fg of [palette.text,palette.muted,palette.accent]){for(const bg of [palette.bg,palette.panel]){const a=luminance(fg),b=luminance(bg),ratio=(Math.max(a,b)+.05)/(Math.min(a,b)+.05);assert.ok(ratio>=4.5);ratios.push(ratio);}}
  return `Text palette minimum ${Math.min(...ratios).toFixed(2)}:1; does not replace full visual accessibility review`;
 });
 check("T-25","","LF text and responsive rules",()=>{
  for(const file of ["index.html","styles.css","content.js","app.js"]){assert.ok(!fs.readFileSync(path.join(src,file)).includes(13),file);}
  assert.ok(css.includes('@media (max-width:760px)'));assert.ok(css.includes('prefers-reduced-motion'));assert.ok(css.includes(':focus-visible'));
  return "LF site files; mobile, reduced-motion and focus rules present; layout needs browser verification";
+});
+check("T-26","","Missing translation script regression",()=>{
+ const f=makeFixture(null);const before=f.texts.map(n=>n.textContent);
+ vm.runInContext(appSource,f.context);
+ assert.deepEqual(f.texts.map(n=>n.textContent),before);assert.ok(f.buttons.every(b=>b.disabled));assert.equal(f.document.documentElement.lang,"en");
+ return "Missing dictionary does not throw or enable broken controls; English HTML remains unchanged";
+});
+check("T-27","","Incomplete translation regression",()=>{
+ const f=makeFixture();delete f.context.window.portfolioContent.ru.contactTitle;const before=f.texts.map(n=>n.textContent);
+ vm.runInContext(appSource,f.context);assert.deepEqual(f.texts.map(n=>n.textContent),before);assert.ok(f.buttons.every(b=>b.disabled));
+ return "Incomplete dictionary leaves English fallback and disabled controls intact";
+});
+check("T-28","","Unsupported language cannot change page",()=>{
+ const f=makeFixture();vm.runInContext(appSource,f.context);const before=f.texts.map(n=>n.textContent);
+ f.buttons[0].dataset.language="unsupported";f.buttons[0].click();assert.deepEqual(f.texts.map(n=>n.textContent),before);assert.equal(f.document.documentElement.lang,"en");
+ return "Unsupported language request is ignored without partial mutation";
+});
+check("T-29","","Actual HTML controls and English fallback parity",()=>{
+ const f=makeFixture();assert.equal(f.buttons.length,3);
+ assert.deepEqual(f.buttons.map(b=>b.dataset.language),["kk","ru","en"]);
+ for(const b of f.buttons){assert.equal(b.attributes["data-testid"],`lang-${b.dataset.language}`);assert.equal(b.attributes.type,"button");assert.equal(b.attributes.lang,b.dataset.language);assert.ok(b.disabled);assert.ok(b.attributes["aria-label"]);assert.equal(b.attributes["aria-pressed"],String(b.dataset.language==="en"));}
+ for(const n of f.texts)assert.equal(n.textContent,copy.en[n.dataset.copy],n.dataset.copy);
+ assert.equal(f.document.title,copy.en.title);assert.equal(f.description.content,copy.en.description);
+ return "Fixture derives real button attributes; static English copy matches dictionary before JavaScript";
 });
 process.exitCode=failures?1:0;

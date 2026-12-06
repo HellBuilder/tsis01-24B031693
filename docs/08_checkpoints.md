@@ -19,7 +19,7 @@ No teacher checkpoint has occurred or been evidenced in this repository. The fie
 - Actual date / teacher feedback / changes / evidence: pending.
 
 ## 04 Quality
-- Status: not started.
+- Status: source review and 15 local source/fixture checks prepared on 2026-12-04; teacher review, browser checks and another-person test pending.
 - Review: traceability, executed tests, manual tester observations, defects and verified AI review decisions.
 - Actual date / teacher feedback / changes / evidence: pending.
 

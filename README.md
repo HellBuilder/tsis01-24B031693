@@ -41,7 +41,7 @@ See `docs/requirements.csv` and `docs/01_requirements.md`. The site must provide
 - `docs/03_design.md` through `08_checkpoints.md`: working design/evidence sources; pending stages stay pending.
 - `docs/tests.csv`: executed checks only; planned cases are in `docs/04_testing.md`.
 - `docs/diagrams/`, `docs/evidence/`: editable designs and genuine evidence.
-- `ai/`: one documented delegated implementation exchange; five stage templates remain incomplete.
+- `ai/`: two documented delegated exchanges (implementation and review); four stage templates remain incomplete.
 - `submission/`: final report, source link, AI evidence, demo link and presentation.
 - `LICENSES.md`: record every reused asset/component before publication.
 - `submission.json`: course schema; personal details and URLs remain unfilled.
@@ -58,3 +58,8 @@ Run `node tools/check-site.cjs` if Node is available. `.gitattributes` keeps tex
 
 ## Remaining content
 Subjects, project details, future plans and a public contact URL are pending. Their short notices are honest prototype content, not completed requirements. Translation wording needs review. No additional personal details are requested now.
+
+## Review status (2026-12-04)
+15 source/DOM-fixture checks pass. Missing/incomplete translation data now preserves the English fallback; two regression tests were verified against the earlier commit. Browser, human and hosted checks are still pending. See docs/05_ai_review.md for decisions and docs/report-source.md for a provisional report source. docs/07_reflection.md is a first-person draft requiring student approval. Do not publish or submit the current placeholders.
+## Draft artifacts (2026-12-04)
+The submission folder now contains an 8-page report, a 4-page AI evidence document and a 6-slide presentation. They are visibly marked drafts and preserve the incomplete evidence and content status. All pages/slides were rendered and inspected. Two recorded AI exchanges are preserved; four stages, browser/manual/hosted checks, teacher approvals and final release/submission remain pending. The first-person reflection requires student review. See submission/README.md.

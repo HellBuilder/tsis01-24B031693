@@ -36,4 +36,20 @@ Subjects, project details, future plans and contact URL are pending. Do not coun
 Hosting and live HTTPS checks are pending. No form, user input processing or authentication exists, so those feature-specific tests are not applicable. English content remains available without JavaScript. Working files were backed up before replacement; review source and Git history before publication.
 
 ## Latest results
-11 narrow source/DOM-fixture checks passed on 2026-12-04; see evidence/local-checks.md and tests.csv. Planned T-01..03 also have fixture results, but their real-browser steps remain pending. The browser tool rejected local file URLs; no visual layout, actual browser language switch, second-browser or external-user test is claimed. All browser/manual/hosted plan cases remain open.
+15 source/DOM-fixture checks passed on 2026-12-04; see evidence/local-review-checks.md and tests.csv. Two regressions were verified to fail against the committed pre-fix runtime. Browser/manual/hosted cases remain open. Earlier 11-check evidence is retained in evidence/local-checks.md.
+
+## Acceptance traceability
+No acceptance criterion is marked fully accepted without its remaining human/browser check.
+
+| AC | Planned cases | Current evidence | Remaining work |
+| --- | --- | --- | --- |
+| AC-01 | T-01..03 | Language fixture PASS; T-26..29 resilience/parity PASS | Actual browser switching and translation review |
+| AC-02 | T-04 | T-18 source target check PASS | Activate links in a browser |
+| AC-03 | T-05 | Supplied name and DnD wording present in source | Student confirms all language meanings |
+| AC-04 | T-06 | Education present | Subject descriptions pending |
+| AC-05 | T-07 | DnD activity present; project notice honest | Student confirms project content/availability |
+| AC-06 | T-08 | Short pending notice | Confirm and add future goals |
+| AC-07 | T-09 | No form or invented profile | Confirm and add HTTPS contact link |
+| AC-08 | T-10 | T-21 source privacy check PASS | Verify final host behavior and translated notice |
+
+Planned checks T-01..03 retain their IDs in the results register but explicitly identify fixture scope; browser execution remains pending. There are no invented FAIL rows for tests that have not run.

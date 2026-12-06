@@ -5,7 +5,7 @@
   "site_url": "https://",
   "repo_url": "https://github.com/",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Codex",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,13 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Local prototype only; not published or tested on hosting.",
+    "Subjects, project details, future plans and public contact link are pending.",
+    "KK/RU/EN wording needs student review.",
+    "15 source/DOM-fixture checks pass; browser, mobile visual, second-browser and another-person tests remain pending.",
+    "Teacher checkpoints and four of the six AI stage records remain incomplete.",
+    "Submission identity, repository/project URLs and final v1.0 tag are pending.",
+    "Report, AI evidence and presentation are provisional until reviewed and completed."
+  ]
 }
